@@ -28,14 +28,4 @@
 - **Backend & Data:** Node.js, FastAPI, Express, PostgreSQL, MongoDB, Serverless Functions
 - **DevOps:** Docker, Kubernetes (K8s), GitHub Actions, CI/CD, Vercel
 
----
 
-### 📊 GitHub Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=usman24I3105&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=usman24I3105&show_icons=true&theme=default&hide_border=true" />
-    <img alt="Usman Azhar's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=usman24I3105&show_icons=true&theme=tokyonight&hide_border=true" />
-  </picture>
-</p>
