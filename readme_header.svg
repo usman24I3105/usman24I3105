@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <rect width="1200" height="300" fill="#1d1f21" />
+
+  <!-- Left side: tilted upward ~10 degrees -->
+  <g transform="translate(290, 145) rotate(-10)">
+    <text x="0" y="0" text-anchor="middle"
+      font-family="'Brush Script MT', 'Segoe Script', 'Apple Chancery', cursive"
+      font-size="88" font-weight="bold" fill="#2bbc8a">
+      Usman Azhar
+    </text>
+    <text x="15" y="65" text-anchor="middle"
+      font-family="'Brush Script MT', 'Segoe Script', 'Apple Chancery', cursive"
+      font-size="44" font-weight="bold" fill="#7a7a7a">
+      Full Stack AI Engineer
+    </text>
+  </g>
+
+  <!-- Right side: horizontal, centered vertically -->
+  <g transform="translate(880, 130)">
+    <text x="0" y="0" text-anchor="middle"
+      font-family="'Brush Script MT', 'Segoe Script', 'Apple Chancery', cursive"
+      font-size="54" font-weight="bold" fill="#ffffff">
+      Portfolio, Projects and
+    </text>
+    <text x="0" y="62" text-anchor="middle"
+      font-family="'Brush Script MT', 'Segoe Script', 'Apple Chancery', cursive"
+      font-size="54" font-weight="bold" fill="#ffffff">
+      Something About Me
+    </text>
+  </g>
+</svg>

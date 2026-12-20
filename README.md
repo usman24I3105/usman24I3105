@@ -1,4 +1,4 @@
-[![Header](./readme_header.jpg "Usman Azhar")](https://usman-azhar-portfolio.vercel.app/)
+[![Header](./readme_header.svg "Usman Azhar")](https://usman-azhar-portfolio.vercel.app/)
 
 # Hello, folks! 👋
 
