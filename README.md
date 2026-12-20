@@ -1,31 +1,32 @@
-### Hi, I'm Usman Azhar 👋
+[![Header](./readme_header.jpg "Usman Azhar")](https://usman-azhar-portfolio.vercel.app/)
 
-**Full Stack AI Engineer** building production AI systems, agentic workflows, and scalable web platforms with **Next.js, TypeScript, FastAPI, OpenAI API, and MCP**.
+# Hello, folks! 👋
 
-- 🔭 **Currently:** Leading full-stack & AI engineering on **HoneyBEE Industrial CRM** (Be My Honey Ltd, UK) and exploring **MCP (Model Context Protocol)** & **RAG** architectures.
-- 🌍 **Track Record:** Delivered **30+ client projects** across the US, UK, and Germany—from 50,000+ listing real estate platforms to autonomous AI agent systems.
-- 🎓 **Education:** B.S. in Software Engineering @ **FAST-NUCES**.
-- 📫 **Reach me:** [Portfolio](https://usman-azhar-portfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/usman-azhar-442199296) · [Email](mailto:usmanazxar@gmail.com)
+My name is **Usman Azhar** and I'm a **Full Stack AI Engineer** from Pakistan, building production AI systems, agentic workflows, and scalable web platforms. You can find me on my [Portfolio](https://usman-azhar-portfolio.vercel.app), on [LinkedIn](https://linkedin.com/in/usman-azhar-442199296), or via [Email](mailto:usmanazxar@gmail.com).
 
----
+## 🔧 Technologies & Tools
 
-### 🚀 Featured AI & Full-Stack Work
+![](https://img.shields.io/badge/AI-OpenAI_API-informational?style=flat&logo=openai&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/AI-MCP-informational?style=flat&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/AI-RAG-informational?style=flat&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Code-TypeScript-informational?style=flat&logo=typescript&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Frontend-Next.js-informational?style=flat&logo=next.js&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Frontend-React-informational?style=flat&logo=react&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Frontend-Tailwind_CSS-informational?style=flat&logo=tailwind-css&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Backend-Node.js-informational?style=flat&logo=node.js&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Backend-FastAPI-informational?style=flat&logo=fastapi&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Database-PostgreSQL-informational?style=flat&logo=postgresql&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Database-MongoDB-informational?style=flat&logo=mongodb&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Tools-Kubernetes-informational?style=flat&logo=kubernetes&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Cloud-Vercel-informational?style=flat&logo=vercel&logoColor=white&color=2bbc8a)
 
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| **[Sintra AI Business Automation](https://sintra-ai-1wy3.vercel.app)** | AI agent hiring platform creating autonomous digital workers with automation recipes & multi-agent chats. | `Next.js` `OpenAI API` `PostgreSQL` `Tailwind` |
-| **[AI Interview Assistant](https://ai-interview-assistant-is5j.vercel.app)** | Real-time voice mock interview platform with role-specific question sets and instant AI feedback. | `Next.js` `TypeScript` `OpenAI API` `Web Audio API` |
-| **[Space Hosting DSM](https://space-hosting.net)** | Unified internal workspace integrating an AI bot via **MCP** and connecting 10+ platforms in one tab. | `MCP` `AI Bot` `Full Stack` |
-| **HoneyBEE Industrial CRM** | Enterprise CRM with POS, product scanning, fulfillment, carrier tracking, and omni-channel ops. | `Next.js` `PostgreSQL` `Serverless` |
-| **[Crown Coastal Homes](https://crowncoastalhomes.com)** | Luxury real estate platform serving **50,000+ listings** across 58 California counties via CRMLS API. | `Next.js` `PostgreSQL` `SSR` `Tailwind` |
+## 🚀 Featured Work
 
----
-
-### 🛠 Core Stack
-
-- **AI & Agents:** OpenAI API, MCP (Model Context Protocol), RAG, Prompt Engineering, LLMOps / MLOps
-- **Frontend:** Next.js, React, TypeScript, Tailwind CSS
-- **Backend & Data:** Node.js, FastAPI, Express, PostgreSQL, MongoDB, Serverless Functions
-- **DevOps:** Docker, Kubernetes (K8s), GitHub Actions, CI/CD, Vercel
-
-
+- **[Sintra AI Business Automation](https://sintra-ai-1wy3.vercel.app)** — AI agent hiring platform creating autonomous digital workers with built-in automation recipes and multi-agent chats (`Next.js`, `OpenAI API`, `PostgreSQL`).
+- **[AI Interview Assistant](https://ai-interview-assistant-is5j.vercel.app)** — Real-time voice mock interview platform with role-specific question sets and instant AI feedback (`Next.js`, `TypeScript`, `OpenAI API`, `Web Audio API`).
+- **[Space Hosting DSM](https://space-hosting.net)** — Unified internal workspace integrating an AI bot via **MCP** and connecting 10+ platforms in a single browser tab.
+- **HoneyBEE Industrial CRM** — Enterprise CRM with POS, product scanning, fulfillment, carrier tracking, and omni-channel ops (`Next.js`, `PostgreSQL`, `Serverless`).
+- **[Crown Coastal Homes](https://crowncoastalhomes.com)** — Luxury real estate platform serving **50,000+ listings** across 58 California counties via CRMLS API (`Next.js`, `PostgreSQL`, `SSR`).
